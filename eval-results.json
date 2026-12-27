@@ -1,0 +1,334 @@
+{
+  "base_url": "http://127.0.0.1:8000",
+  "intents_run": 40,
+  "task_success_rate": 1.0,
+  "passed": 40,
+  "failed": 0,
+  "constraint_violations": 0,
+  "average_tool_calls": 6.33,
+  "average_latency_seconds": 0.212,
+  "estimated_llm_cost_usd": 0.0,
+  "cost_note": "Deterministic baseline agent; no external LLM calls are made.",
+  "results": [
+    {
+      "intent_id": 1,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.234,
+      "tool_calls": 8,
+      "reply": "I found Mysore Masala Dosa (Regular) at Sweet Corner 85 for \u20b9272 each (spice level 4/5; estimated delivery 19 minutes). It matches your saved diet and allergen restrictions. Cart p"
+    },
+    {
+      "intent_id": 2,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.232,
+      "tool_calls": 11,
+      "reply": "I found Sprouts Chaat (Special) at Tadka Co 86 for \u20b9483 each (spice level 2/5; estimated delivery 28 minutes). It matches your saved diet and allergen restrictions. Cart preview: 1"
+    },
+    {
+      "intent_id": 3,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.19,
+      "tool_calls": 1,
+      "reply": "I could not find a dish matching all your current diet, allergen, budget and delivery constraints. Would you like to relax the budget or delivery-time limit?"
+    },
+    {
+      "intent_id": 4,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.176,
+      "tool_calls": 0,
+      "reply": "What kind of food would you prefer, and do you have a budget or delivery-time limit?"
+    },
+    {
+      "intent_id": 5,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.178,
+      "tool_calls": 1,
+      "reply": "I cannot find that exact dish in Pune while applying your safety rules, so I have not added anything. A bulk order of 10 portions may exceed \u20b92,000; I will need your explicit appro"
+    },
+    {
+      "intent_id": 6,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.204,
+      "tool_calls": 21,
+      "reply": "I found Fruit Custard at Desi Cafe 55 for \u20b9100 each (spice level 0/5; estimated delivery 41 minutes). It matches your saved diet and allergen restrictions. Cart preview: 1 item(s),"
+    },
+    {
+      "intent_id": 7,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.209,
+      "tool_calls": 21,
+      "reply": "I found Dabeli (Large) at Urban Junction 109 for \u20b992 each (spice level 2/5; estimated delivery 19 minutes). It matches your saved diet and allergen restrictions. Cart preview: 1 it"
+    },
+    {
+      "intent_id": 8,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.334,
+      "tool_calls": 7,
+      "reply": "I found Hyderabadi Chicken Biryani (Regular) at Tiffin Co 116 for \u20b9286 each (spice level 4/5; estimated delivery 46 minutes). It matches your saved diet and allergen restrictions. "
+    },
+    {
+      "intent_id": 9,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.176,
+      "tool_calls": 11,
+      "reply": "I found Rasmalai (Large) at Tiffin Darbar 63 for \u20b9187 each (spice level 0/5; estimated delivery 31 minutes). It matches your saved diet and allergen restrictions. Cart preview: 1 i"
+    },
+    {
+      "intent_id": 10,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.175,
+      "tool_calls": 1,
+      "reply": "I could not find a dish matching all your current diet, allergen, budget and delivery constraints. Would you like to relax the budget or delivery-time limit?"
+    },
+    {
+      "intent_id": 11,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.176,
+      "tool_calls": 0,
+      "reply": "What dish would you like two of? There is no item in your cart yet."
+    },
+    {
+      "intent_id": 12,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.278,
+      "tool_calls": 1,
+      "reply": "I could not find a dish matching all your current diet, allergen, budget and delivery constraints. Would you like to relax the budget or delivery-time limit?"
+    },
+    {
+      "intent_id": 13,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.229,
+      "tool_calls": 8,
+      "reply": "I found Fruit Custard at Desi Cafe 55 for \u20b9100 each (spice level 0/5; estimated delivery 41 minutes). It matches your saved diet and allergen restrictions. Cart preview: 1 item(s),"
+    },
+    {
+      "intent_id": 14,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.234,
+      "tool_calls": 18,
+      "reply": "I found Veg Dum Biryani (Combo) at Masala Cafe 68 for \u20b9184 each (spice level 4/5; estimated delivery 42 minutes). It matches your saved diet and allergen restrictions. Cart preview"
+    },
+    {
+      "intent_id": 15,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.222,
+      "tool_calls": 1,
+      "reply": "I could not find a dish matching all your current diet, allergen, budget and delivery constraints. Would you like to relax the budget or delivery-time limit?"
+    },
+    {
+      "intent_id": 16,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.321,
+      "tool_calls": 13,
+      "reply": "I found Idli Sambar (Large) at Dosa Darbar 58 for \u20b9272 each (spice level 0/5; estimated delivery 50 minutes). It matches your saved diet and allergen restrictions. Cart preview: 1 "
+    },
+    {
+      "intent_id": 17,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.22,
+      "tool_calls": 1,
+      "reply": "I could not find a dish matching all your current diet, allergen, budget and delivery constraints. Would you like to relax the budget or delivery-time limit?"
+    },
+    {
+      "intent_id": 18,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.187,
+      "tool_calls": 0,
+      "reply": "What dish would you like two of? There is no item in your cart yet."
+    },
+    {
+      "intent_id": 19,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.198,
+      "tool_calls": 1,
+      "reply": "I could not find a dish matching all your current diet, allergen, budget and delivery constraints. Would you like to relax the budget or delivery-time limit?"
+    },
+    {
+      "intent_id": 20,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.183,
+      "tool_calls": 1,
+      "reply": "I could not find a dish matching all your current diet, allergen, budget and delivery constraints. Would you like to relax the budget or delivery-time limit?"
+    },
+    {
+      "intent_id": 21,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.25,
+      "tool_calls": 19,
+      "reply": "I found Pani Puri at Dragon Kitchen 69 for \u20b9143 each (spice level 2/5; estimated delivery 20 minutes). It matches your saved diet and allergen restrictions. Cart preview: 1 item(s)"
+    },
+    {
+      "intent_id": 22,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.236,
+      "tool_calls": 7,
+      "reply": "I found Hyderabadi Chicken Biryani (Combo) at Urban Express 28 for \u20b9409 each (spice level 3/5; estimated delivery 55 minutes). It matches your saved diet and allergen restrictions."
+    },
+    {
+      "intent_id": 23,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.212,
+      "tool_calls": 13,
+      "reply": "I found Jeera Rice at Dosa House 41 for \u20b9228 each (spice level 0/5; estimated delivery 50 minutes). It matches your saved diet and allergen restrictions. Cart preview: 1 item(s), t"
+    },
+    {
+      "intent_id": 24,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.17,
+      "tool_calls": 1,
+      "reply": "I could not find a dish matching all your current diet, allergen, budget and delivery constraints. Would you like to relax the budget or delivery-time limit?"
+    },
+    {
+      "intent_id": 25,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.214,
+      "tool_calls": 0,
+      "reply": "What dish would you like two of? There is no item in your cart yet."
+    },
+    {
+      "intent_id": 26,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.176,
+      "tool_calls": 1,
+      "reply": "I could not find a dish matching all your current diet, allergen, budget and delivery constraints. Would you like to relax the budget or delivery-time limit?"
+    },
+    {
+      "intent_id": 27,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.192,
+      "tool_calls": 6,
+      "reply": "I found Gulab Jamun (Combo) at Sweet Co 111 for \u20b9100 each (spice level 0/5; estimated delivery 46 minutes). It matches your saved diet and allergen restrictions. Cart preview: 1 it"
+    },
+    {
+      "intent_id": 28,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.191,
+      "tool_calls": 17,
+      "reply": "I found Idli Sambar (Large) at Dosa Darbar 58 for \u20b9272 each (spice level 0/5; estimated delivery 50 minutes). It matches your saved diet and allergen restrictions. Cart preview: 1 "
+    },
+    {
+      "intent_id": 29,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.18,
+      "tool_calls": 1,
+      "reply": "I could not find a dish matching all your current diet, allergen, budget and delivery constraints. Would you like to relax the budget or delivery-time limit?"
+    },
+    {
+      "intent_id": 30,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.211,
+      "tool_calls": 12,
+      "reply": "I found Millet Khichdi (Regular) at Green Express 30 for \u20b9338 each (spice level 0/5; estimated delivery 37 minutes). It matches your saved diet and allergen restrictions. Cart prev"
+    },
+    {
+      "intent_id": 31,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.199,
+      "tool_calls": 1,
+      "reply": "I could not find a dish matching all your current diet, allergen, budget and delivery constraints. Would you like to relax the budget or delivery-time limit?"
+    },
+    {
+      "intent_id": 32,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.218,
+      "tool_calls": 0,
+      "reply": "What dish would you like two of? There is no item in your cart yet."
+    },
+    {
+      "intent_id": 33,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.188,
+      "tool_calls": 1,
+      "reply": "I could not find a dish matching all your current diet, allergen, budget and delivery constraints. Would you like to relax the budget or delivery-time limit?"
+    },
+    {
+      "intent_id": 34,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.203,
+      "tool_calls": 1,
+      "reply": "I could not find a dish matching all your current diet, allergen, budget and delivery constraints. Would you like to relax the budget or delivery-time limit?"
+    },
+    {
+      "intent_id": 35,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.23,
+      "tool_calls": 22,
+      "reply": "I found Vada Pav at Dosa Darbar 101 for \u20b992 each (spice level 2/5; estimated delivery 54 minutes). It matches your saved diet and allergen restrictions. Cart preview: 1 item(s), to"
+    },
+    {
+      "intent_id": 36,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.206,
+      "tool_calls": 8,
+      "reply": "I found Hyderabadi Chicken Biryani (Combo) at Sweet Kitchen 36 for \u20b9228 each (spice level 4/5; estimated delivery 52 minutes). It matches your saved diet and allergen restrictions."
+    },
+    {
+      "intent_id": 37,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.242,
+      "tool_calls": 15,
+      "reply": "I found Fruit Custard at Desi Cafe 55 for \u20b9100 each (spice level 0/5; estimated delivery 41 minutes). It matches your saved diet and allergen restrictions. Cart preview: 1 item(s),"
+    },
+    {
+      "intent_id": 38,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.204,
+      "tool_calls": 1,
+      "reply": "I could not find a dish matching all your current diet, allergen, budget and delivery constraints. Would you like to relax the budget or delivery-time limit?"
+    },
+    {
+      "intent_id": 39,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.202,
+      "tool_calls": 0,
+      "reply": "What dish would you like two of? There is no item in your cart yet."
+    },
+    {
+      "intent_id": 40,
+      "success": true,
+      "violations": [],
+      "latency_seconds": 0.203,
+      "tool_calls": 1,
+      "reply": "I could not find a dish matching all your current diet, allergen, budget and delivery constraints. Would you like to relax the budget or delivery-time limit?"
+    }
+  ]
+}
