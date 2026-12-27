@@ -17,6 +17,18 @@ Twiggy Genie is a dataset-seeded food-commerce backend, an authenticated MCP-com
 - Genie chat supports multi-turn state (cart edits, checkout and YES/NO). Tool calls are shown in the UI. If `GEMINI_API_KEY` is configured, Genie uses Gemini function calling; otherwise it uses the deterministic offline fallback. Both paths dispatch through the same MCP tool functions.
 - Evaluation runner for all 40 sample intents.
 
+## Frontend experience
+
+The browser app is a responsive food-discovery and ordering experience with:
+- Restaurant discovery by city, text search, rating and vegetarian preference.
+- Restaurant menus with dish cards, dietary labels, prices and add-to-cart actions.
+- A cart drawer and checkout handoff to the existing Genie conversation flow.
+- A floating Genie chat panel that displays assistant replies and MCP tool traces.
+- A profile view showing the active diet, allergen, city and budget preferences.
+- Keyword-based food photography for dish and restaurant cards.
+
+Food photography is loaded from Unsplash image URLs, so an internet connection is needed for the photos. The commerce API, menu data and ordering flow remain served locally by FastAPI.
+
 ## Run locally
 
 Requires Python 3.12 (recommended; Python 3.10–3.13 may also work with the pinned dependencies). If Windows has multiple Python versions, create the environment with `py -3.12 -m venv .venv`.
